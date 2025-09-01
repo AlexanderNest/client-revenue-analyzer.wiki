@@ -7,3 +7,4 @@
 4. Сохранить файл локально. Можно использовать папку data
 5. В настройке `app.google.calendar.serviceAccountFilePath` указать путь к этому файлу.
 6. Добавить в google calendar сервисный аккаунт в список тех, кому доступен выбранный календарь, выдав полные права доступа. Делается это в настройках календаря. E-mail сервисного аккаунта взять из Cloud Console.
+7. app.google.calendar.integration.enabled = true
